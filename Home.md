@@ -1,4 +1,4 @@
-<center><img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/img1.jpg" alt="image of PCarts and reader board" width="300"></center>
+<img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/img1.jpg" alt="image of PCarts and reader board" width="500">
 
 # Getting Started
 Please [check the Readme](https://github.com/carlgoshert/PC_Cartridge_System/blob/master/README.md) for information on what this project is and how to buy/manufacture the hardware.
