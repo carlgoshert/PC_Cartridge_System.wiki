@@ -18,6 +18,7 @@ You will need the following tools to assemble the enclosure.
 ### Assembly:
 1. 3D print your preferred enclosure. Printing and source files are available at [](https://github.com/carlgoshert/PC_Cartridge_System/tree/master/stls).
 <img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/br1.jpg" width="500"/>
+
 **A "Slim" version of the cartridge system is available for those who wish to store their PCarts in cassette tape cases. In order to safely use Slim PCarts, please print the "Slim" variant of the cartridge reader enclosure.**
 
 2. Using your soldering iron or heat set insert tool, add 4 inserts to the inner holes on the upper side of the enclosure's bottom shell. 
