@@ -7,7 +7,7 @@ You will need the following tools to assemble the enclosure.
 - M2.5 heat set inserts
 <img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/tool1.jpg" width="500"/>
 
-- M2.5 Button head screws (8mm length)
+- M2.5 Button head screws (6mm & 8mm length)
 <img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/tool2.jpg" width="500"/>
 
 - A 1.5 hex alan key. This may have been included with your screws.
@@ -19,7 +19,7 @@ You will need the following tools to assemble the enclosure.
 1. 3D print your preferred enclosure. Printing and source files are available at [](https://github.com/carlgoshert/PC_Cartridge_System/tree/master/stls).
 <img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/br1.jpg" width="500"/>
 
-**A "Slim" version of the cartridge system is available for those who wish to store their PCarts in cassette tape cases. In order to safely use Slim PCarts, please print the "Slim" variant of the cartridge reader enclosure.**
+**A "Slim" version of the cartridge system is available for those who wish to store their PCarts in cassette tape cases. In order to safely use Slim PCarts, please print the "Slim" variant of the cartridge reader enclosure. The assembly instructions are the same.**
 
 2. Using your soldering iron or heat set insert tool, add 4 inserts to the inner holes on the upper side of the enclosure's bottom shell. 
 <img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/br2.jpg" width="500"/>
@@ -27,7 +27,7 @@ You will need the following tools to assemble the enclosure.
 3. Add 4 heat set inserts to the pegs on the underside of the enclosure's top shell. Make sure the top of the inserts are flush with the plastic around them, as much as possible.
 <img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/br3.jpg" width="500"/>
 
-4. Using 8mm M2.5 screws, install the reader board to the upper side of the bottom shell.
+4. Using 6mm M2.5 screws, install the reader board to the upper side of the bottom shell.
 <img src="https://github.com/carlgoshert/PC_Cartridge_System/blob/master/images/wiki/br4.jpg" width="500"/>
 
 5. Place the top shell on top of the bottom shell, making sure to align the notch in the top shell with the USB Type-C port, and flip them over.
