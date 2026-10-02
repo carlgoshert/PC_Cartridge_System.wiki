@@ -2,7 +2,8 @@
 There are two versions of the 3D prints for both cartridges and readers: "Standard" and "Slim". The Standard version is 20mm thick while the Slim version is 12mm thick and can fit in a cassette tape cartridge. The assembly instructions are the same for both. For safety, please use the Standard readers with Standard PCarts, and Slim readers with Slim PCarts.
 
 # Building a PCart Reader
-After receiving a PCart Reader PCB from a manufacturer, please follow these steps to assemble the cartridge reader peripheral.
+
+After assembling a PCart Reader PCB or receiving an assembled PCB from a PCB manufacturer, please follow these steps to assemble the cartridge reader peripheral.
 
 ### Tools:
 You will need the following tools to assemble the enclosure.
