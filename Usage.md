@@ -1,10 +1,7 @@
-PCarts can be used as general-purpose USB flashdrives, just like regular microSD cards, but their intended use is for storing executable software and gaming roms for PC gaming setups. Please refer to each of the sections below on how to use PCarts in these scenarios. Know that PCart usage is not limited to these examples. Please share how _*you*_ use PCarts with us at [r/PCCartridges](https://www.reddit.com/r/pccartridges).
+PCarts can be used as general-purpose USB flashdrives, just like regular microSD cards, but their intended use is for storing executable software and gaming roms for PC gaming setups. Please refer to each of the sections below on how to use PCarts in these scenarios. Know that PCart usage is not limited to these examples. Please share how _*you*_ use PCarts with us over on Reddit at [r/PCCartridges](https://www.reddit.com/r/pccartridges).
 
-# Using with Kazeta
-Kazeta is a cartridge-based gaming OS for PC <https://kazeta.org/>. It is a complete Linux operating system with retro-inspired features and runs any portable DRM-free software on specifically formated cartridges. Please see their website and Github Wiki for more details.
-
-**Kazeta requires cartridges to be formated to the ext4 filesystem.** You may need Linux or a third-party Windows application to achieve this.
-I recommend using the-outcaster's kzi generator from github <https://github.com/the-outcaster/kzi-cartridge-generator> for easily creating cartridge data for Kazeta.
+# Using with Linux
+I have released a [companion app specifically for Linux](https://github.com/carlgoshert/PCartLoader) for the PCart system. It is a simple but versatile application that runs silently in the background and appears as a system tray icon for desktops that support Qt. With PCartLoader, you can create config files to store on your PCarts that tell the app what software on the cartridge you want to run. While PCartLoader is running, it will automatically load and launch any cartridge when it is plugged into your computer (this behavior can be disabled). Please check out [the github page](https://github.com/carlgoshert/PCartLoader) to find the latest release and read more about it.
 
 # Using with Steam
 LewdM3at created a script <https://github.com/LewdM3at/Steam-Games-Cartridges> for running Steam games off cartridges. It was originally intended for use with SSD's in an external Sata-to-USB adapter, but is compatible with the PCart system. Check out his Reddit post for more info: <https://www.reddit.com/r/pcmasterrace/comments/1ux13ui/steam_game_cartridges/>
